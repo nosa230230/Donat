@@ -1,0 +1,19 @@
+body {
+    background-color: #ffffff;
+    text-align: center;
+}
+
+hr {
+
+    height: 10px;
+
+    width: 600px;
+}
+
+label {
+    background-color: #fffcfc;
+}
+
+b {
+    background-color: #4f0a0a;
+}
